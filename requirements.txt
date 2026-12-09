@@ -1,5 +1,4 @@
-gdown==4.7.1
-numpy==1.23.5
+numpy==2.21.0
 opencv_python==4.8.0.74
 streamlit==1.25.0
 tensorflow==2.12.0
